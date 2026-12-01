@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interactive Portfolio Starter"
+  short_description: "Build and adapt a bilingual creative portfolio"
+  default_prompt: "Use $interactive-portfolio-starter to adapt the bundled site with my own approved content."

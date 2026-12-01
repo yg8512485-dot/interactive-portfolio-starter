@@ -1,0 +1,196 @@
+.aboutProfile {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.profileRole,
+.profileLocation,
+.profileSummary,
+.sectionHeading,
+.experienceTitle,
+.experienceDate,
+.experienceCopy {
+  font-family: var(--font-sans), sans-serif;
+  letter-spacing: normal;
+}
+
+.profileRole {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.profileLocation {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.profileSummary,
+.experienceCopy {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.profileSummary {
+  max-width: 29rem;
+}
+
+.experience {
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+.sectionHeading {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.experienceList {
+  display: grid;
+  column-gap: clamp(1.25rem, 4vw, 4rem);
+  margin-top: 0.9rem;
+}
+
+.experienceItem {
+  border-top-width: 1px;
+  padding: 1rem 0 1.1rem;
+}
+
+.experienceDate {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+
+.experienceTitle {
+  margin-top: 0.3rem;
+  font-size: clamp(1.1rem, 1.45vw, 1.35rem);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.experienceCopy {
+  max-width: 37rem;
+  margin-top: 0.35rem;
+}
+
+.mobilePrimary {
+  margin-top: 1.75rem;
+}
+
+.desktopPrimary,
+.desktopCodes {
+  display: none;
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.contactAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid #84838a;
+  border-radius: 0.35rem;
+  padding: 0.55rem 0.95rem;
+  color: #f1edf0;
+  font: 600 1rem/1.35 var(--font-sans), sans-serif;
+  letter-spacing: normal;
+}
+
+.contactAction:is(:hover, :focus-visible) {
+  background: #303039;
+  color: #fff;
+}
+
+.sendEmail {
+  border-color: #f2ecef;
+  background: #f2ecef;
+  color: #201d23;
+}
+
+.sendEmail:is(:hover, :focus-visible) {
+  border-color: #fff;
+  background: #fff;
+  color: #201d23;
+}
+
+.primaryAddress,
+.copyStatus,
+.manualCopy,
+.inlineCopy {
+  font: 400 0.9375rem/1.5 var(--font-sans), sans-serif;
+  letter-spacing: normal;
+}
+
+.primaryAddress {
+  margin-top: 0.65rem;
+  color: #d1cad5;
+  overflow-wrap: anywhere;
+}
+
+.inlineCopy {
+  min-height: 44px;
+  color: #d1cad5;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.inlineCopy:is(:hover, :focus-visible) {
+  color: #fff;
+}
+
+.copyStatus {
+  margin-top: 0.45rem;
+  color: #e3dbe5;
+}
+
+.manualCopy {
+  display: block;
+  width: min(100%, 22rem);
+  min-height: 44px;
+  margin-top: 0.35rem;
+  border: 1px solid #84838a;
+  border-radius: 0.35rem;
+  padding: 0.45rem 0.65rem;
+  background: #181820;
+  color: #fff;
+  font-size: 1rem;
+  user-select: text;
+}
+
+.mobileExtras {
+  display: grid;
+  justify-items: start;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.mobileQr {
+  width: min(100%, 11.5rem);
+}
+
+.mobileQr .codeCaption > span {
+  font: 400 0.875rem/1.4 var(--font-sans), sans-serif;
+  letter-spacing: normal;
+}
+
+@media (min-width: 640px) {
+  .experienceList { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 820px) {
+  .aboutProfile { flex-basis: 100%; }
+}
+
+@media (min-width: 1024px) {
+  .mobilePrimary,
+  .mobileExtras { display: none; }
+
+  .desktopPrimary,
+  .desktopCodes { display: block; }
+}

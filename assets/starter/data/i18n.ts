@@ -1,0 +1,147 @@
+import type { Localized } from "@/lib/types";
+
+/**
+ * All interface copy lives here.
+ * Add a key below and use it with `t("your.key")` — no component edits needed.
+ * Key format: `section.item`.
+ */
+export const dictionary = {
+  "a11y.skip": { en: "Skip to content", zh: "跳到主要内容" },
+
+  "nav.work": { en: "WORK", zh: "作品" },
+  "nav.about": { en: "ABOUT", zh: "关于" },
+  "nav.contact": { en: "CONTACT", zh: "联系" },
+  "nav.menu": { en: "MENU", zh: "菜单" },
+  "nav.close": { en: "CLOSE", zh: "关闭" },
+  "nav.language": { en: "LANGUAGE", zh: "语言" },
+
+  "hero.ctaWork": { en: "Explore work", zh: "浏览作品" },
+  "hero.ctaReel": { en: "Watch showreel", zh: "观看作品混剪" },
+  "hero.scroll": { en: "SCROLL TO EXPLORE", zh: "向下滚动" },
+  "hero.bgPlay": { en: "PLAY BACKGROUND", zh: "播放背景" },
+  "hero.bgPause": { en: "PAUSE BACKGROUND", zh: "暂停背景" },
+  "hero.videoOff": { en: "BACKGROUND VIDEO OFF", zh: "背景视频已暂停" },
+  "hero.reelTitle": { en: "SHOWREEL", zh: "作品集片段" },
+  "hero.reelNote": {
+    en: "Explore the project pages to see their media, process and credits.",
+    zh: "打开项目详情，查看作品素材、创作过程与相关说明。",
+  },
+
+  "work.previousProject": { en: "PREVIOUS PROJECT", zh: "上一个作品" },
+  "work.nextProject": { en: "NEXT PROJECT", zh: "下一个作品" },
+  "work.scrollProjects": { en: "SCROLL TO SWITCH PROJECTS", zh: "滚动切换作品" },
+  "work.coverLoop": { en: "Circular gallery", zh: "环形画廊" },
+  "work.rotateGallery": { en: "Drag to rotate", zh: "左右拖动旋转" },
+  "work.pauseLoop": { en: "Pause gallery", zh: "暂停画廊" },
+  "work.playLoop": { en: "Play gallery", zh: "播放画廊" },
+  "work.program": { en: "OPENING SELECTION", zh: "开场选片" },
+  "work.orbit": { en: "Spatial project gallery", zh: "立体作品画廊" },
+  "work.orbitScroll": { en: "Scroll to browse", zh: "上下滚动浏览" },
+  "work.orbitContinue": { en: "Scroll down to About", zh: "继续向下进入「关于」" },
+  "work.orbitExit": { en: "Continue to About", zh: "继续浏览「关于」" },
+  "work.archive": { en: "PROJECT ARCHIVE", zh: "分类档案" },
+  "work.categories": { en: "PROJECT CATEGORIES", zh: "作品分类" },
+  "work.title": { en: "SELECTED WORK", zh: "精选作品" },
+  "work.intro": {
+    en: "3D worlds, animated stories and experiments in light and motion. Explore the films and the ideas behind them by discipline.",
+    zh: "从三维场景与动画叙事，到光色与动态影像实验。按创作方向浏览影片、静帧和项目过程。",
+  },
+  "work.all": { en: "ALL", zh: "全部" },
+  "work.count": { en: "PROJECTS", zh: "个项目" },
+  "work.empty": {
+    en: "No projects in this category yet.",
+    zh: "该分类暂无作品。",
+  },
+  "work.mutedPreview": { en: "MUTED PREVIEW", zh: "静音预览" },
+  "work.moreStills": { en: "PROJECT STILL", zh: "作品静帧" },
+  "work.platformPreview": { en: "WATCH IN PROJECT", zh: "进入详情观看" },
+  "work.view": { en: "VIEW PROJECT", zh: "查看项目" },
+  "work.demo": { en: "SAMPLE", zh: "示例" },
+  "work.openHint": { en: "OPEN PROJECT", zh: "打开项目" },
+
+  "cat.eyebrow": { en: "03 / PRACTICE", zh: "03 / 创作方向" },
+  "cat.title": { en: "FIELDS OF PRACTICE", zh: "创作方向" },
+  "cat.intro": {
+    en: "Explore the work by creative discipline.",
+    zh: "按创作方向浏览作品。",
+  },
+  "cat.viewAll": { en: "VIEW ALL", zh: "查看全部" },
+  "cat.empty": { en: "No works yet", zh: "暂无作品" },
+  "cat.works": { en: "WORKS", zh: "件作品" },
+
+  "about.eyebrow": { en: "04 / ABOUT", zh: "04 / 关于" },
+  "about.title": { en: "ABOUT", zh: "关于" },
+  "about.bioLabel": { en: "PROFILE", zh: "个人简介" },
+  "about.philosophyLabel": { en: "PHILOSOPHY", zh: "设计理念" },
+  "about.directionsLabel": { en: "DIRECTIONS", zh: "创作方向" },
+  "about.skillsLabel": { en: "SKILLS", zh: "技能" },
+  "about.education": { en: "EDUCATION", zh: "教育背景" },
+  "about.experience": { en: "EXPERIENCE", zh: "经历与项目" },
+  "about.honors": { en: "RECOGNITION", zh: "奖项与荣誉" },
+  "contact.eyebrow": { en: "05 / CONTACT", zh: "05 / 联系" },
+  "contact.title1": { en: "LET'S CREATE", zh: "一起创造" },
+  "contact.title2": { en: "SOMETHING.", zh: "点什么。" },
+  "contact.subtitle": {
+    en: "Open to collaborations, commissions and conversations about images that do not exist yet.",
+    zh: "欢迎合作、委托，以及关于那些尚不存在的图像的交流。",
+  },
+  "contact.emailLabel": { en: "EMAIL", zh: "邮箱" },
+  "contact.emailEmpty": { en: "[ ADD YOUR EMAIL ]", zh: "[ 请填写你的邮箱 ]" },
+  "contact.socialLabel": { en: "SOCIAL", zh: "社交媒体" },
+  "contact.linkEmpty": { en: "ADD LINK", zh: "待添加链接" },
+  "contact.copy": { en: "COPY EMAIL", zh: "复制邮箱" },
+  "contact.copied": { en: "COPIED", zh: "已复制" },
+  "contact.mailSubject": { en: "Collaboration · Portfolio", zh: "合作咨询 · 作品集" },
+  "contact.note": {
+    en: "Contact details above are placeholders. Add your real email and links in data/site.ts — nothing has been invented for you.",
+    zh: "以上联系方式均为占位提示，请在 data/site.ts 中填写真实邮箱与链接；此处未替你编造任何信息。",
+  },
+
+  "footer.nav": { en: "NAVIGATION", zh: "导航" },
+  "footer.top": { en: "BACK TO TOP", zh: "返回顶部" },
+  "footer.rights": { en: "CREATIVE PORTFOLIO", zh: "创意作品集" },
+  "footer.tagline": { en: "DESIGNING IMAGINARY WORLDS", zh: "创造想象中的世界" },
+  "footer.lang": { en: "LANGUAGE", zh: "语言" },
+
+  "modal.close": { en: "CLOSE", zh: "关闭" },
+  "modal.overview": { en: "OVERVIEW", zh: "项目介绍" },
+  "modal.concept": { en: "CONCEPT", zh: "创作理念" },
+  "modal.process": { en: "CREATION / PRESENTATION", zh: "创作与呈现" },
+  "modal.stills": { en: "STILLS & RELATED STUDIES", zh: "静帧与相关练习" },
+  "modal.source": { en: "CONTEXT / CREDITS", zh: "作品说明与资料依据" },
+  "modal.duration": { en: "DURATION", zh: "时长" },
+  "modal.media": { en: "FILM", zh: "影像" },
+  "modal.cover": { en: "COVER", zh: "封面" },
+  "modal.chapters": { en: "PROJECT CHAPTERS", zh: "项目章节" },
+  "modal.previous": { en: "Previous project", zh: "上一个作品" },
+  "modal.previousShort": { en: "Previous", zh: "上一个作品" },
+  "modal.originalPost": { en: "OPEN ORIGINAL POST ↗", zh: "查看原始发布 ↗" },
+  "modal.category": { en: "CATEGORY", zh: "分类" },
+  "modal.scrollNext": { en: "KEEP SCROLLING TO OPEN", zh: "继续下滑进入" },
+  "modal.next": { en: "NEXT PROJECT", zh: "下一个作品" },
+  "modal.placeholder": {
+    en: "SAMPLE DATA — This project is placeholder content. Replace the copy in data/projects.ts and drop your own MP4 + cover into /public.",
+    zh: "示例数据 — 本项目为占位内容。请在 data/projects.ts 中替换文案，并将自己的 MP4 与封面放入 /public。",
+  },
+
+  "player.play": { en: "PLAY", zh: "播放" },
+  "player.pause": { en: "PAUSE", zh: "暂停" },
+  "player.mute": { en: "MUTE", zh: "静音" },
+  "player.unmute": { en: "UNMUTE", zh: "取消静音" },
+  "player.fullscreen": { en: "FULLSCREEN", zh: "全屏" },
+  "player.exitFullscreen": { en: "EXIT FULLSCREEN", zh: "退出全屏" },
+  "player.loading": { en: "LOADING VIDEO", zh: "视频加载中" },
+  "player.error": { en: "VIDEO UNAVAILABLE", zh: "视频无法加载" },
+  "player.errorHint": {
+    en: "The file may be missing or the format unsupported. Check the path in data/projects.ts.",
+    zh: "文件可能缺失或格式不受支持，请检查 data/projects.ts 中的路径。",
+  },
+  "player.retry": { en: "RETRY", zh: "重试" },
+  "player.empty": {
+    en: "No video added yet — add an MP4 in /public/videos and reference it in the project data.",
+    zh: "尚未添加视频 — 请把 MP4 放入 /public/videos 并在作品数据中引用。",
+  },
+  "player.sample": { en: "PLACEHOLDER CLIP", zh: "占位片段" },
+} as const satisfies Record<string, Localized>;
+
+export type DictKey = keyof typeof dictionary;
